@@ -1,0 +1,141 @@
+.section {
+  padding: 6rem 2.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.inner {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+.imgSide {
+  position: relative;
+}
+
+.photoPlaceholder {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  max-width: 380px;
+  border-radius: var(--radius-xl);
+  background: rgba(181, 123, 238, 0.07);
+  border: 1px solid rgba(181, 123, 238, 0.18);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: rgba(181, 123, 238, 0.45);
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+
+.photoIcon {
+  width: 56px;
+  height: 56px;
+  opacity: 0.4;
+}
+
+/* To use a real photo, replace .photoPlaceholder with: */
+/* <img src="/your-photo.jpg" alt="Julia Johnson" className={styles.photo} /> */
+.photo {
+  width: 100%;
+  max-width: 380px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(181, 123, 238, 0.18);
+}
+
+.deco {
+  position: absolute;
+  width: 66px;
+  height: 66px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+}
+
+.deco1 {
+  background: rgba(94, 203, 245, 0.12);
+  border: 1px solid rgba(94, 203, 245, 0.22);
+  bottom: -18px;
+  right: 12px;
+}
+
+.deco2 {
+  background: rgba(249, 123, 189, 0.1);
+  border: 1px solid rgba(249, 123, 189, 0.18);
+  top: -16px;
+  left: -16px;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--purple);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+
+.body {
+  font-size: 16px;
+  color: var(--text-muted);
+  line-height: 1.8;
+  margin-bottom: 1.25rem;
+}
+
+.body strong {
+  color: rgba(240, 237, 248, 0.75);
+  font-weight: 500;
+}
+
+.stats {
+  display: flex;
+  gap: 2.5rem;
+  margin-top: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.stat {}
+
+.statNum {
+  font-family: var(--font-mono);
+  font-size: 28px;
+  font-weight: 700;
+  background: var(--grad-main);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.2;
+}
+
+.statLabel {
+  font-size: 13px;
+  color: var(--text-subtle);
+  margin-top: 3px;
+}
+
+@media (max-width: 768px) {
+  .section { padding: 4rem 1.25rem; }
+  .layout { grid-template-columns: 1fr; gap: 3rem; }
+  .photoPlaceholder, .photo { max-width: 280px; margin: 0 auto; }
+  .deco2 { left: -8px; }
+}
