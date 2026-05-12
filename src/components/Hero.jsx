@@ -41,7 +41,7 @@ export default function Hero() {
           <a href="#work" className={styles.btnPrimary} onClick={(e) => { e.preventDefault(); document.getElementById('work')?.scrollIntoView({ behavior: 'smooth' }) }}>
             View my work
           </a>
-          <a href="/public/TechComa_Resume.pdf" className={styles.btnOutline} target="_blank" rel="noopener noreferrer">
+          <a href="/TechComa_Resume.pdf" className={styles.btnOutline} target="_blank" rel="noopener noreferrer">
             Download resume ↗
           </a>
         </div>
