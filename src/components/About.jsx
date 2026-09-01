@@ -1,9 +1,9 @@
 import styles from './About.module.css'
 
 const stats = [
-  { num: '8+', label: 'projects shipped' },
+  { num: '4+', label: 'featured projects' },
   { num: '2026', label: 'available to start' },
-  { num: 'MD', label: 'based / open to remote' },
+  { num: 'MD', label: 'based / open to DMV' },
 ]
 
 export default function About() {
@@ -12,11 +12,7 @@ export default function About() {
       <div className={styles.inner}>
         <div className={styles.layout}>
           <div className={styles.imgSide}>
-            {/*Profile photo*/}
-            <img 
-              src="/Headshotphoto.png"
-              alt="Julia Johnson"
-            /> 
+            <img src="/Headshotphoto.png" alt="Julia Johnson" />
             <div className={styles.profileImage}>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" className={styles.photoIcon}>
                 <circle cx="12" cy="8" r="4" />
@@ -32,20 +28,18 @@ export default function About() {
             <p className={styles.label}>Who I am</p>
             <h2 className={styles.title}>About me</h2>
 
-            {/* ✏️ Edit this bio to be your own! */}
             <p className={styles.body}>
-              I’m a software developer and data professional with a growing focus in compliance,
-              governance, and responsible technology systems. My work combines software engineering,
-              backend development, data analytics, and governance-aware problem solving to build solutions
-              that are both scalable and trustworthy. Through TechComa.dev, I showcase projects involving
-              Python, SQL, APIs, analytics dashboards, machine learning, and data pipelines while exploring areas such as privacy,
-              AI governance, healthcare technology, and data integrity. I’m passionate about using technology and data to improve decisions, 
-              streamline operations, and support secure, ethical digital systems.
+              I’m a software development graduate focused on data engineering, backend development, analytics,
+              and data quality. I build projects that move data from raw inputs to reliable, usable outputs using
+              Python, SQL, APIs, relational databases, and cloud data platforms. My portfolio includes ETL pipelines,
+              data validation workflows, software testing deliverables, database-backed applications, and analytics
+              projects designed around real business and operational questions.
             </p>
             <p className={styles.body}>
-              When I'm not coding, you'll find me{' '}
-              <strong>Tending to my garden and creating memories with my family</strong>. I'm actively looking
-              for roles starting 2026.
+              I’m especially interested in entry-level data engineering, data integration, software development,
+              QA/testing, and technical analyst roles where I can contribute strong problem solving, documentation,
+              and hands-on development skills. When I'm not coding, you'll find me{' '}
+              <strong>tending to my garden and creating memories with my family</strong>.
             </p>
 
             <div className={styles.stats}>
