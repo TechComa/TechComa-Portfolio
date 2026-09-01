@@ -4,25 +4,25 @@ const skills = [
   {
     icon: '⚡',
     name: 'Languages',
-    tags: ['Python', 'Java', 'C#', 'SQL'],
+    tags: ['Python', 'C#', 'JavaScript', 'SQL'],
     accent: 'purple',
   },
   {
     icon: '🔷',
-    name: 'Big Data',
-    tags: ['Apache Spark', 'Kafka', 'Airflow', 'Machine Learning'],
+    name: 'Data Engineering',
+    tags: ['PySpark', 'pandas', 'ETL/ELT', 'Delta Lake', 'Data Quality'],
     accent: 'cyan',
   },
   {
     icon: '🌐',
-    name: 'Frontend',
-    tags: ['React', 'Next.js', 'TypeScript', 'Tailwind'],
+    name: 'Software & APIs',
+    tags: ['React', 'FastAPI', 'REST APIs', 'Node/Express', 'Git/GitHub'],
     accent: 'pink',
   },
   {
     icon: '☁️',
-    name: 'Cloud & Storage',
-    tags: ['AWS', 'GCP', 'MySQL', 'PostgreSQL'],
+    name: 'Cloud & Databases',
+    tags: ['Azure Databricks', 'ADLS Gen2', 'Power BI', 'PostgreSQL', 'MySQL', 'SQL Server'],
     accent: 'amber',
   },
 ]
