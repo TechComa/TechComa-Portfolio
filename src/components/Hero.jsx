@@ -32,9 +32,9 @@ export default function Hero() {
         </h1>
 
         <p className={styles.sub}>
-          Software Developer & Data Professional 
-          building analytics, backend, and privacy-aware systems. Graduate
-          at <strong>DeVry University</strong>.
+          B.S. Software Development graduate focused on <strong>data engineering, software development,
+          analytics, and data quality</strong>. I build practical pipelines, APIs, database-backed applications,
+          and testing solutions with Python, SQL, Azure Databricks, and modern development tools.
         </p>
 
         <div className={styles.cta}>
