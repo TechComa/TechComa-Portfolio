@@ -32,9 +32,8 @@ export default function Hero() {
         </h1>
 
         <p className={styles.sub}>
-          B.S. Software Development graduate focused on <strong>data engineering, software development,
-          analytics, and data quality</strong>. I build practical pipelines, APIs, database-backed applications,
-          and testing solutions with Python, SQL, Azure Databricks, and modern development tools.
+          Data Engineer & Software Developer building reliable data pipelines, backend systems, and analytics solutions. B.S. Software Development
+          graduate with a focus in <strong>Big Data & Analytics</strong>.
         </p>
 
         <div className={styles.cta}>

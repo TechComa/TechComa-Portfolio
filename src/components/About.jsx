@@ -29,17 +29,14 @@ export default function About() {
             <h2 className={styles.title}>About me</h2>
 
             <p className={styles.body}>
-              I’m a software development graduate focused on data engineering, backend development, analytics,
-              and data quality. I build projects that move data from raw inputs to reliable, usable outputs using
-              Python, SQL, APIs, relational databases, and cloud data platforms. My portfolio includes ETL pipelines,
-              data validation workflows, software testing deliverables, database-backed applications, and analytics
-              projects designed around real business and operational questions.
+              I’m a software developer and data professional focused on data engineering, analytics, backend development, and data quality.
+              My work includes building end to end pipelines, validating and transforming operational data, and developing APIs, creating analytics ready datasets, and 
+              designing systems that support reliable decisions. 
             </p>
             <p className={styles.body}>
-              I’m especially interested in entry-level data engineering, data integration, software development,
-              QA/testing, and technical analyst roles where I can contribute strong problem solving, documentation,
-              and hands-on development skills. When I'm not coding, you'll find me{' '}
-              <strong>tending to my garden and creating memories with my family</strong>.
+              Through TechComa.dev, I showchase projects using Python, SQL, PySPark, Azure Databricks, Delta Lake, FastAPI, PostgreSQL, Power BI,
+              and software testing. I'm actively pursuing opportunities in data engineering, data integration,  software development, technical analysis,
+              and quality focused technology roles.
             </p>
 
             <div className={styles.stats}>

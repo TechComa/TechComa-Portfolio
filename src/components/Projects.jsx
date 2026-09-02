@@ -4,16 +4,27 @@ const projects = [
   {
     number: '01',
     category: 'Data Engineering',
+    title: 'FleetReady — Aviation Data Engineering Platform',
+    description:
+      'Built an end-to-end aviation data pipeline processing 40,875 synthetic operational records through Bronze, Silver, and Gold layers in Azure Databricks. Used PySpark, Delta Lake, and Unity Catalog to validate, transform, and model aircraft, flight, maintenance, and parts data for fleet readiness, downtime, component reliability, and inventory risk analysis.',
+    tags: ['Azure Databricks', 'PySpark', 'Delta Lake', 'Unity Catalog', 'SQL', 'Data Quality'],
+    demo: null,
+    github: 'https://github.com/TechComa/fleetready-data-engineering',
+    accent: 'purple',
+  },
+  {
+    number: '02',
+    category: 'Data Engineering',
     title: 'Healthcare Appointment No-Show ETL + Insights Assistant',
     description:
       'Built a healthcare data pipeline processing 49,000+ appointment records to analyze no-show trends. Cleaned and transformed source data with Python and pandas, created analytics-ready features, and developed an interactive Streamlit experience for exploring results.',
     tags: ['Python', 'pandas', 'ETL', 'Data Quality', 'Streamlit'],
     demo: 'https://techcoma-healthcare-noshow.streamlit.app/',
     github: 'https://github.com/TechComa/healthcare-noshow-etl-ai',
-    accent: 'purple',
+    accent: 'cyan',
   },
   {
-    number: '02',
+    number: '03',
     category: 'Software Development',
     title: 'BioAI DNA Sequence Analyzer',
     description:
@@ -24,7 +35,7 @@ const projects = [
     accent: 'pink',
   },
   {
-    number: '03',
+    number: '04',
     category: 'Software Quality',
     title: 'QA Testing Portfolio',
     description:
@@ -32,17 +43,6 @@ const projects = [
     tags: ['QA', 'Test Cases', 'Defect Reporting', 'Functional Testing'],
     demo: null,
     github: 'https://github.com/TechComa/QA-Test-Plan-AutomationExcercise',
-    accent: 'cyan',
-  },
-  {
-    number: '04',
-    category: 'Data Analysis',
-    title: 'Aircraft Maintenance Log Analyzer',
-    description:
-      'Used Python and pandas to clean and analyze aircraft engine maintenance records, standardize fields, address missing data, and produce repeatable exploratory analysis for maintenance trends and data-quality review.',
-    tags: ['Python', 'pandas', 'Data Cleaning', 'Aviation Data'],
-    demo: null,
-    github: 'https://github.com/TechComa/aircraft-log-analyzer',
     accent: 'purple',
   },
 ]
